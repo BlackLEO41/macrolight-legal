@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Macrolight</title>
+<style>
+  :root { --green:#10B981; --ink:#0F172A; --muted:#64748B; --bg:#FAFAF9; --line:#E5E7EB; }
+  * { box-sizing:border-box; }
+  body { font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; margin:0; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  .nav { display:flex; align-items:center; gap:10px; margin-bottom:32px; font-size:14px; }
+  .nav a { color:var(--muted); text-decoration:none; }
+  .nav a:hover { color:var(--green); }
+  .logo { width:32px; height:32px; border-radius:8px; background:var(--green); display:grid; place-items:center; color:#fff; font-weight:800; font-size:15px; text-decoration:none; }
+  h1 { font-size:32px; letter-spacing:-0.02em; margin:0 0 24px; }
+  h2 { font-size:22px; margin:40px 0 12px; }
+  h3 { font-size:17px; margin:28px 0 8px; }
+  p, li { color:var(--ink); }
+  a { color:var(--green); }
+  hr { border:0; border-top:1px solid var(--line); margin:36px 0; }
+  code { background:#F1F5F9; padding:2px 6px; border-radius:4px; font-size:14px; }
+  blockquote { border-left:3px solid var(--green); margin:16px 0; padding:8px 16px; color:var(--muted); background:#fff; border-radius:0 8px 8px 0; }
+  table { border-collapse:collapse; width:100%; margin:16px 0; }
+  th, td { border:1px solid var(--line); padding:8px 12px; text-align:left; }
+  footer { margin-top:64px; color:var(--muted); font-size:13px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a class="logo" href="./">M</a>
+    <a href="./">Macrolight</a>
+    <span>›</span>
+    <span>Privacy Policy</span>
+  </div>
+  <h1>Macrolight Privacy Policy</h1>
+<p><strong>Version 1.0</strong>
+<strong>Effective date:</strong> 2026-05-06
+<strong>Last updated:</strong> 2026-05-06</p>
+<hr>
+<h2>1. Introduction</h2>
+<p>This Privacy Policy (&quot;Policy&quot;) explains how the <strong>Macrolight</strong> mobile application (&quot;App&quot;, &quot;we&quot;, &quot;us&quot;, &quot;our&quot;) collects, uses, shares, and protects your personal data. This Policy is written to comply with the EU General Data Protection Regulation (&quot;GDPR&quot;), the Turkish Personal Data Protection Law (&quot;KVKK&quot;), and Apple App Store privacy requirements.</p>
+<p>Macrolight was previously known as &quot;NutriLens&quot; and &quot;RecipeAI&quot;. The product has been rebranded to Macrolight; the underlying technical infrastructure remains the same.</p>
+<p>By using Macrolight, you acknowledge that you have read and understood this Policy.</p>
+<hr>
+<h2>2. Data Controller</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Controller</td>
+<td>Nuray Yağcı (sole proprietor)</td>
+</tr>
+<tr>
+<td>Country</td>
+<td>Türkiye (Turkey)</td>
+</tr>
+<tr>
+<td>Email</td>
+<td><a href="mailto:support@macrolight.app">support@macrolight.app</a></td>
+</tr>
+</tbody></table>
+<p>For data subject requests, please contact us by email at the address above.</p>
+<hr>
+<h2>3. Categories of Personal Data We Collect</h2>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Examples</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Account data</strong></td>
+<td>Email address, display name</td>
+<td>Sign-up form, Apple/Google login</td>
+</tr>
+<tr>
+<td><strong>Authentication credentials</strong></td>
+<td>Password (hashed via bcrypt by Supabase Auth — we never see plaintext)</td>
+<td>Sign-up / login</td>
+</tr>
+<tr>
+<td><strong>Profile data</strong></td>
+<td>Profile picture URL (from Apple/Google), username</td>
+<td>Social login, user editing</td>
+</tr>
+<tr>
+<td><strong>User-generated content</strong></td>
+<td>Recipes you create, photos you upload, comments, likes, follow relationships</td>
+<td>In-app interaction</td>
+</tr>
+<tr>
+<td><strong>Health-related personal data</strong> ⚠️</td>
+<td>Weight, height, age, gender, daily calorie goal, body composition</td>
+<td>User-entered (voluntary)</td>
+</tr>
+<tr>
+<td><strong>Nutrition logs</strong></td>
+<td>Daily food log, water intake, weight tracking, meal photos and AI nutrition analysis results</td>
+<td>In-app interaction, camera capture</td>
+</tr>
+<tr>
+<td><strong>Usage data</strong></td>
+<td>App-open events, feature usage counts, monthly scan counts</td>
+<td>Automatic in-app telemetry</td>
+</tr>
+<tr>
+<td><strong>Device data</strong></td>
+<td>Device model, iOS version, language, region</td>
+<td>Apple standard attribution</td>
+</tr>
+<tr>
+<td><strong>Technical data</strong></td>
+<td>IP address (transient security logs), APNS push notification token</td>
+<td>Automatic</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>IMPORTANT — Special Category Data:</strong> Weight, height, body composition, and other health-related metrics are classified as <strong>&quot;special categories of personal data&quot;</strong> under GDPR Article 9 and <strong>&quot;özel nitelikli kişisel veri&quot;</strong> under KVKK Article 6. We process these only with your <strong>explicit consent</strong>, granted when you enter the data into the App. You may withdraw consent at any time, in which case the data will be deleted.</p>
+</blockquote>
+<hr>
+<h2>4. Data We Do NOT Collect</h2>
+<p>In the interest of transparency, we do <strong>not</strong> collect:</p>
+<ul>
+<li><strong>Precise location:</strong> No Core Location usage; we do not track where you are.</li>
+<li><strong>Contacts, calendar, photo library:</strong> Only single camera-captured images you explicitly take are processed. We do not access your photo library or address book.</li>
+<li><strong>Apple Health (HealthKit):</strong> No HealthKit integration at this time.</li>
+<li><strong>Financial data:</strong> Card and payment data is handled exclusively by Apple. We see only anonymized purchase events.</li>
+<li><strong>Advertising identifiers (IDFA):</strong> We do not perform behavioral advertising and do not access IDFA.</li>
+</ul>
+<hr>
+<h2>5. Purposes of Processing</h2>
+<p>We process your personal data for the following purposes:</p>
+<ol>
+<li>Creating, authenticating, and managing your account</li>
+<li>Storing and displaying your recipes, posts, and community interactions</li>
+<li>Providing AI-powered recipe extraction and food photo analysis</li>
+<li>Tracking your daily calorie, macronutrient, and health-related goals</li>
+<li>Managing your subscription and renewal status</li>
+<li>Improving service quality, debugging, and preventing security threats</li>
+<li>Enforcing community rules (content moderation, anti-spam)</li>
+<li>Complying with legal obligations (tax records, lawful requests)</li>
+<li>Sending APNS push notifications (likes, comments, follows, reminders)</li>
+</ol>
+<hr>
+<h2>6. Legal Bases for Processing (GDPR Article 6 / KVKK Article 5-6)</h2>
+<table>
+<thead>
+<tr>
+<th>Data / Processing</th>
+<th>Legal Basis</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Account management, subscriptions</td>
+<td>GDPR Art. 6(1)(b) — Performance of a contract / KVKK Art. 5/2(c)</td>
+</tr>
+<tr>
+<td>User content, in-app activity</td>
+<td>GDPR Art. 6(1)(b) and 6(1)(f) — Legitimate interests</td>
+</tr>
+<tr>
+<td>Health-related data (weight, height, calorie tracking)</td>
+<td>GDPR Art. 9(2)(a) — <strong>Explicit consent</strong> / KVKK Art. 6/3</td>
+</tr>
+<tr>
+<td>Security logs, fraud prevention</td>
+<td>GDPR Art. 6(1)(f) — Legitimate interests</td>
+</tr>
+<tr>
+<td>Marketing communications</td>
+<td>GDPR Art. 6(1)(a) — Consent</td>
+</tr>
+<tr>
+<td>Legal obligations (tax, lawful requests)</td>
+<td>GDPR Art. 6(1)(c) — Legal obligation</td>
+</tr>
+<tr>
+<td>Push notifications</td>
+<td>GDPR Art. 6(1)(a) — Consent (revocable via iOS Settings)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Sharing with Third Parties</h2>
+<p>To provide the service, we share certain data with the following service providers (data processors). All processors are contractually bound to safeguard your data and process it only on our instructions.</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Purpose</th>
+<th>Data Shared</th>
+<th>Region</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Apple Inc.</td>
+<td>App distribution, In-App Purchases, Sign in with Apple, APNS push notifications</td>
+<td>Apple account ID, device token, purchase records</td>
+<td>USA</td>
+</tr>
+<tr>
+<td>Supabase Inc.</td>
+<td>Backend infrastructure (auth, database, storage, edge functions)</td>
+<td>Email, profile, recipes, photos, comments, health data</td>
+<td>USA / EU</td>
+</tr>
+<tr>
+<td>Google LLC (Gemini API)</td>
+<td>AI analysis of uploaded photos and videos</td>
+<td>Uploaded photo/video files (transient — not retained per Google&#39;s API policy)</td>
+<td>USA</td>
+</tr>
+<tr>
+<td>Google LLC (Sign in with Google)</td>
+<td>OAuth login</td>
+<td>Email, name, profile picture URL</td>
+<td>USA</td>
+</tr>
+<tr>
+<td>Resend Inc.</td>
+<td>Transactional email (password reset, etc.)</td>
+<td>Email address</td>
+<td>USA</td>
+</tr>
+<tr>
+<td>RapidAPI Marketplace (Instagram Looter, FlashAPI)</td>
+<td>Instagram media URL extraction</td>
+<td>Instagram post URL only</td>
+<td>USA</td>
+</tr>
+<tr>
+<td>Fly.io (yt-dlp microservice)</td>
+<td>TikTok / YouTube video downloading</td>
+<td>Video URL only</td>
+<td>USA / EU</td>
+</tr>
+</tbody></table>
+<h3>International Transfers</h3>
+<p>Data may be transferred to, stored in, and processed in countries outside the European Economic Area or Türkiye, including the United States. For such transfers we rely on:</p>
+<ul>
+<li>Standard Contractual Clauses (SCCs) approved by the European Commission;</li>
+<li>The data subject&#39;s <strong>explicit consent</strong> under KVKK Art. 9 and GDPR Art. 49(1)(a) where SCCs are not in place.</li>
+</ul>
+<hr>
+<h2>8. Data Retention</h2>
+<table>
+<thead>
+<tr>
+<th>Data Category</th>
+<th>Retention Period</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Active account data</td>
+<td>For as long as your account is active</td>
+</tr>
+<tr>
+<td>After account deletion</td>
+<td>All identifiable data deleted within <strong>30 days</strong> of deletion request, except records we must retain for legal reasons (e.g., tax records — 10 years per Turkish Tax Procedure Law)</td>
+</tr>
+<tr>
+<td>Community posts</td>
+<td>Persist until manually deleted; on account deletion they are anonymized</td>
+</tr>
+<tr>
+<td>Server access / security logs</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Push notification token</td>
+<td>Until invalidated by an iOS event, or 6 months of inactivity</td>
+</tr>
+<tr>
+<td>Backups</td>
+<td>Rolling 30-day backups; deleted from backups within at most 30 days of account deletion</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Your Rights</h2>
+<h3>Under GDPR (Articles 15–22)</h3>
+<ul>
+<li><strong>Access</strong> — request a copy of the personal data we hold about you</li>
+<li><strong>Rectification</strong> — correct inaccurate or incomplete data</li>
+<li><strong>Erasure</strong> (&quot;right to be forgotten&quot;) — request deletion under specified conditions</li>
+<li><strong>Restriction of processing</strong> — limit how we use your data</li>
+<li><strong>Data portability</strong> — receive your data in a machine-readable format</li>
+<li><strong>Object</strong> to processing based on legitimate interests</li>
+<li><strong>Withdraw consent</strong> at any time (without affecting prior lawful processing)</li>
+<li><strong>Not be subject</strong> to decisions based solely on automated processing producing legal effects</li>
+<li><strong>Lodge a complaint</strong> with your national supervisory authority</li>
+</ul>
+<h3>Under KVKK (Article 11)</h3>
+<p>In addition to similar rights as above, you may also request that any rectification or deletion be communicated to third parties to whom data was transferred, and seek compensation for damages caused by unlawful processing.</p>
+<h3>How to Exercise Your Rights</h3>
+<p>Email <strong><a href="mailto:support@macrolight.app">support@macrolight.app</a></strong> from the email address associated with your account. We will respond within <strong>30 days</strong> (extendable in complex cases). You may also file a complaint with:</p>
+<ul>
+<li><strong>Türkiye:</strong> Kişisel Verileri Koruma Kurulu — <a href="https://www.kvkk.gov.tr">www.kvkk.gov.tr</a></li>
+<li><strong>EU/EEA:</strong> Your national Data Protection Authority</li>
+</ul>
+<hr>
+<h2>10. Children&#39;s Privacy</h2>
+<p>Macrolight is <strong>not intended for children under 13 years of age</strong>. We do not knowingly collect personal data from children under 13. In the EU/EEA, the age limit may be higher under GDPR Art. 8 (typically 16, depending on member state).</p>
+<p>If we learn that we have collected data from a child under 13 (or the applicable age in your jurisdiction), we will delete the account immediately. Parents or legal guardians may contact <strong><a href="mailto:support@macrolight.app">support@macrolight.app</a></strong> to request deletion.</p>
+<p>The App&#39;s age rating in the App Store is 4+, but account creation requires the user to confirm they are at least 13 years old (or the applicable minimum in their jurisdiction).</p>
+<hr>
+<h2>11. Security Measures</h2>
+<p>We implement the following technical and organizational measures:</p>
+<ul>
+<li>TLS 1.2+ encryption in transit</li>
+<li>Supabase Row-Level Security (RLS) policies for access control</li>
+<li>bcrypt password hashing (we never store plaintext passwords)</li>
+<li>API keys stored only in environment variables, never in source code</li>
+<li>Regular backups and disaster recovery plans</li>
+<li>Limited personnel access on a need-to-know basis (support tasks only)</li>
+<li>Suspicious-activity monitoring</li>
+</ul>
+<p>While no system is perfectly secure, we follow industry best practices.</p>
+<hr>
+<h2>12. Data Breach Notification</h2>
+<p>If we become aware of a personal data breach involving your data:</p>
+<ul>
+<li><strong>Under GDPR:</strong> We will notify the relevant supervisory authority within <strong>72 hours</strong>, and notify affected users without undue delay if the breach poses a high risk to their rights and freedoms (Articles 33–34).</li>
+<li><strong>Under KVKK:</strong> We will notify the Turkish Data Protection Authority within <strong>72 hours</strong> and inform affected users in a reasonable time, per the KVKK Data Breach Notification Communiqué.</li>
+</ul>
+<hr>
+<h2>13. Apple Privacy Nutrition Labels Mapping</h2>
+<p>For App Store privacy labels, our data practices map as follows:</p>
+<table>
+<thead>
+<tr>
+<th>App Store Category</th>
+<th>Data Type</th>
+<th>Linked to User</th>
+<th>Used to Track</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Data Linked to You</strong></td>
+<td>Email, name, user content, health &amp; fitness, purchases, identifiers (user ID), usage data, diagnostics</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>Data Not Linked to You</strong></td>
+<td>Crash logs, performance metrics</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody></table>
+<p><strong>No third-party tracking is performed.</strong></p>
+<hr>
+<h2>14. Cookies and Web Tracking</h2>
+<p>The App itself does not use cookies, since it is a native iOS application. If you visit our website (e.g., macrolight.app) we may use only strictly necessary cookies. No third-party advertising or analytics cookies are used.</p>
+<hr>
+<h2>15. Changes to this Policy</h2>
+<p>We may update this Policy from time to time. Material changes will be notified to you via email and an in-app notice. The current version is always available at this URL. The effective date is shown at the top of the document.</p>
+<hr>
+<h2>16. Contact</h2>
+<p>For questions, requests, or complaints about this Policy:</p>
+<p><strong>Email:</strong> <a href="mailto:support@macrolight.app">support@macrolight.app</a>
+<strong>Postal address:</strong> Available on request.</p>
+<hr>
+<p><strong>Version 1.0 — Effective date: 2026-05-06</strong></p>
+
+  <footer>© Macrolight · <a href="mailto:support@macrolight.app">support@macrolight.app</a></footer>
+</div>
+</body>
+</html>

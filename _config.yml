@@ -1,0 +1,10 @@
+title: Macrolight Legal
+description: Privacy Policy, Terms of Service and EULA for the Macrolight iOS app.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - "*.md"

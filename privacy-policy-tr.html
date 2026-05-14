@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Macrolight</title>
+<style>
+  :root { --green:#10B981; --ink:#0F172A; --muted:#64748B; --bg:#FAFAF9; --line:#E5E7EB; }
+  * { box-sizing:border-box; }
+  body { font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; margin:0; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  .nav { display:flex; align-items:center; gap:10px; margin-bottom:32px; font-size:14px; }
+  .nav a { color:var(--muted); text-decoration:none; }
+  .nav a:hover { color:var(--green); }
+  .logo { width:32px; height:32px; border-radius:8px; background:var(--green); display:grid; place-items:center; color:#fff; font-weight:800; font-size:15px; text-decoration:none; }
+  h1 { font-size:32px; letter-spacing:-0.02em; margin:0 0 24px; }
+  h2 { font-size:22px; margin:40px 0 12px; }
+  h3 { font-size:17px; margin:28px 0 8px; }
+  p, li { color:var(--ink); }
+  a { color:var(--green); }
+  hr { border:0; border-top:1px solid var(--line); margin:36px 0; }
+  code { background:#F1F5F9; padding:2px 6px; border-radius:4px; font-size:14px; }
+  blockquote { border-left:3px solid var(--green); margin:16px 0; padding:8px 16px; color:var(--muted); background:#fff; border-radius:0 8px 8px 0; }
+  table { border-collapse:collapse; width:100%; margin:16px 0; }
+  th, td { border:1px solid var(--line); padding:8px 12px; text-align:left; }
+  footer { margin-top:64px; color:var(--muted); font-size:13px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a class="logo" href="./">M</a>
+    <a href="./">Macrolight</a>
+    <span>›</span>
+    <span>Gizlilik Politikası</span>
+  </div>
+  <h1>Macrolight Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+<p><strong>Versiyon 1.0</strong>
+<strong>Yürürlük tarihi:</strong> 2026-05-06
+<strong>Son güncelleme:</strong> 2026-05-06</p>
+<hr>
+<h2>1. Giriş</h2>
+<p>Bu Gizlilik Politikası ve Aydınlatma Metni (&quot;Politika&quot;), <strong>Macrolight</strong> mobil uygulamasını (&quot;Uygulama&quot;) kullandığınızda kişisel verilerinizin nasıl işlendiğini açıklar. Politika, 6698 sayılı Kişisel Verilerin Korunması Kanunu (&quot;KVKK&quot;) kapsamında veri sorumlusu sıfatıyla aydınlatma yükümlülüğümüzü yerine getirmek üzere hazırlanmıştır.</p>
+<p>Macrolight, daha önce &quot;NutriLens&quot; ve &quot;RecipeAI&quot; adlarıyla hizmet vermiş olup yeniden markalaşma sonrası güncel ismi Macrolight&#39;tır. Teknik altyapımız aynı kalmaya devam etmektedir.</p>
+<hr>
+<h2>2. Veri Sorumlusu Kimlik Bilgileri (KVKK Md. 10)</h2>
+<table>
+<thead>
+<tr>
+<th>Bilgi</th>
+<th>Değer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Veri Sorumlusu</td>
+<td>Nuray Yağcı (Şahıs İşletmesi)</td>
+</tr>
+<tr>
+<td>Adres</td>
+<td>Türkiye</td>
+</tr>
+<tr>
+<td>E-posta</td>
+<td><a href="mailto:support@macrolight.app">support@macrolight.app</a></td>
+</tr>
+<tr>
+<td>Yetkili Kişi (Veri Sorumlusu Temsilcisi)</td>
+<td>Nuray Yağcı</td>
+</tr>
+</tbody></table>
+<p>KVKK kapsamında veri sahibi haklarınızı kullanmak için lütfen yukarıdaki e-posta adresine yazılı olarak başvurunuz.</p>
+<hr>
+<h2>3. İşlenen Kişisel Veri Kategorileri</h2>
+<table>
+<thead>
+<tr>
+<th>Kategori</th>
+<th>Veri Türü</th>
+<th>Toplama Yöntemi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Kimlik bilgileri</strong></td>
+<td>E-posta adresi, görünen ad (display name)</td>
+<td>Kayıt formu, Apple/Google ile giriş</td>
+</tr>
+<tr>
+<td><strong>İletişim bilgileri</strong></td>
+<td>E-posta adresi</td>
+<td>Kayıt formu, destek talepleri</td>
+</tr>
+<tr>
+<td><strong>Hesap güvenliği</strong></td>
+<td>Şifre (Supabase Auth tarafından bcrypt ile hash&#39;lenir; biz açık metni göremeyiz)</td>
+<td>Kayıt / giriş</td>
+</tr>
+<tr>
+<td><strong>Profil bilgileri</strong></td>
+<td>Profil resmi URL&#39;si (Apple/Google&#39;dan), kullanıcı adı</td>
+<td>Sosyal giriş, kullanıcı düzenlemesi</td>
+</tr>
+<tr>
+<td><strong>Kullanıcı içeriği</strong></td>
+<td>Oluşturduğunuz tarifler, yüklediğiniz fotoğraflar, yorumlar, beğeniler, takip ilişkileri</td>
+<td>Uygulama içi etkileşim</td>
+</tr>
+<tr>
+<td><strong>Sağlıkla ilgili veriler (özel nitelikli kişisel veri – KVKK Md. 6)</strong></td>
+<td>Kilo, boy, yaş, cinsiyet, günlük kalori hedefi, vücut kompozisyonu</td>
+<td>Kullanıcı tarafından gönüllü giriş</td>
+</tr>
+<tr>
+<td><strong>Yemek/beslenme verisi</strong></td>
+<td>Günlük yemek günlüğü, su tüketimi, kilo takip kayıtları, çekilen yemek fotoğrafları, içerik analizi sonuçları</td>
+<td>Uygulama içi etkileşim, fotoğraf çekme</td>
+</tr>
+<tr>
+<td><strong>Kullanım verileri</strong></td>
+<td>Uygulama açılış olayları, özellik kullanım sayıları, aylık tarama sayıları</td>
+<td>Otomatik (uygulama içi telemetri)</td>
+</tr>
+<tr>
+<td><strong>Cihaz verileri</strong></td>
+<td>Cihaz modeli, iOS sürümü, dil, bölge</td>
+<td>Apple standart attribution</td>
+</tr>
+<tr>
+<td><strong>Teknik veriler</strong></td>
+<td>IP adresi (geçici güvenlik logları için), APNS bildirim tokeni</td>
+<td>Otomatik</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>ÖNEMLİ – Özel Nitelikli Kişisel Veri Uyarısı:</strong> Kilo, boy, vücut kompozisyonu gibi sağlığa ilişkin verileriniz KVKK Md. 6 kapsamında <strong>özel nitelikli kişisel veri</strong> olarak kabul edilmektedir. Bu veriler ancak <strong>açık rızanız</strong> ile işlenebilir. Uygulamayı kullanarak ve bu verileri girerek bu işlemeye açık rıza verdiğinizi beyan etmektesiniz. Rızanızı dilediğiniz zaman geri çekebilirsiniz; bu durumda ilgili veriler silinir.</p>
+</blockquote>
+<hr>
+<h2>4. Toplamadığımız Veriler</h2>
+<p>Şeffaflık adına, <strong>toplamadığımız</strong> veri kategorilerini de açıklamak isteriz:</p>
+<ul>
+<li><strong>Konum verisi:</strong> Hassas konum (Core Location) erişimi istemeyiz; konumunuzu izlemiyoruz.</li>
+<li><strong>Rehber, takvim, fotoğraf galerisi:</strong> Yalnızca açıkça çektiğiniz tek bir kameralı fotoğraf işlenir; galerinize erişmiyoruz.</li>
+<li><strong>Apple Health (HealthKit):</strong> Şu an HealthKit entegrasyonu yoktur.</li>
+<li><strong>Finansal veri:</strong> Kart bilgisi vb. ödeme bilgilerine erişimimiz yoktur. Tüm ödemeler Apple üzerinden yapılır; biz yalnızca anonimleştirilmiş satın alma olaylarını görürüz.</li>
+<li><strong>Reklam tanımlayıcıları (IDFA):</strong> Davranışsal reklam yapmıyoruz; IDFA kullanmıyoruz.</li>
+</ul>
+<hr>
+<h2>5. Kişisel Verilerin İşlenme Amaçları</h2>
+<p>Verileriniz aşağıdaki amaçlarla işlenir:</p>
+<ol>
+<li>Hesap oluşturma, kimlik doğrulama ve hesabınızın yönetimi</li>
+<li>Tariflerinizi, gönderilerinizi ve topluluk etkileşimlerinizi saklamak ve göstermek</li>
+<li>Yapay zekâ destekli tarif çıkarma ve fotoğraf bazlı yiyecek tanıma hizmetleri sunmak</li>
+<li>Günlük kalori, makro besin ve sağlık hedeflerinizi takip etmek</li>
+<li>Aboneliklerinizi ve abonelik durumunuzu yönetmek</li>
+<li>Hizmet kalitesini iyileştirmek, hata ayıklamak ve güvenlik tehditlerini önlemek</li>
+<li>Topluluk kurallarını uygulamak (uygunsuz içerik tespiti, spam engelleme)</li>
+<li>Yasal yükümlülüklerimizi yerine getirmek (vergi, talep yanıtları, mahkeme kararları)</li>
+<li>APNS push bildirimleri (yorumlar, beğeniler, takipler, hatırlatıcılar) iletmek</li>
+</ol>
+<hr>
+<h2>6. Kişisel Verilerin İşlenmesinin Hukuki Sebepleri (KVKK Md. 5/2 ve 6/3)</h2>
+<table>
+<thead>
+<tr>
+<th>Veri Kategorisi</th>
+<th>Hukuki Sebep</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hesap, kimlik, iletişim</td>
+<td>Md. 5/2(c): Sözleşmenin kurulması veya ifası için gerekli olması</td>
+</tr>
+<tr>
+<td>Kullanıcı içeriği, kullanım verileri</td>
+<td>Md. 5/2(c) ve Md. 5/2(f): Meşru menfaat</td>
+</tr>
+<tr>
+<td>Sağlıkla ilgili veriler (kilo, boy vb.)</td>
+<td>Md. 6/3: <strong>Açık rıza</strong></td>
+</tr>
+<tr>
+<td>Teknik veriler / IP / log</td>
+<td>Md. 5/2(ç): Hukuki yükümlülük; Md. 5/2(f): Meşru menfaat (güvenlik)</td>
+</tr>
+<tr>
+<td>Push bildirim tokeni</td>
+<td>Md. 5/1: Açık rıza (bildirimleri istediğiniz zaman iOS Ayarlar&#39;dan kapatabilirsiniz)</td>
+</tr>
+<tr>
+<td>Pazarlama/topluluk öne çıkarma</td>
+<td>Md. 5/1: Açık rıza</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Üçüncü Taraflara Aktarım (KVKK Md. 8 ve 9)</h2>
+<p>Hizmetimizin sağlanabilmesi için aşağıda listelenen yurt dışında yerleşik hizmet sağlayıcılara veri aktarımı yapılmaktadır. KVKK Md. 9 uyarınca bu aktarımlar <strong>açık rızanız</strong> alınarak gerçekleştirilmektedir.</p>
+<table>
+<thead>
+<tr>
+<th>Hizmet Sağlayıcı</th>
+<th>Amaç</th>
+<th>Aktarılan Veriler</th>
+<th>Bölge</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Apple Inc.</td>
+<td>Uygulama dağıtımı, IAP (uygulama içi satın alma), Apple ile Giriş, APNS push bildirimleri</td>
+<td>Apple hesap kimliği, cihaz tokeni, satın alma kayıtları</td>
+<td>ABD</td>
+</tr>
+<tr>
+<td>Supabase Inc.</td>
+<td>Backend altyapısı (kimlik doğrulama, veritabanı, depolama, edge fonksiyonlar)</td>
+<td>E-posta, profil, tarifler, fotoğraflar, yorumlar, sağlık verileri</td>
+<td>ABD / AB</td>
+</tr>
+<tr>
+<td>Google LLC (Gemini API)</td>
+<td>Yüklenen fotoğraf ve videoların yapay zekâ ile analizi</td>
+<td>Yüklediğiniz fotoğraf/video dosyası (Google&#39;ın politikasına göre saklanmaz, geçici işlem)</td>
+<td>ABD</td>
+</tr>
+<tr>
+<td>Google LLC (Google ile Giriş)</td>
+<td>OAuth oturum açma</td>
+<td>E-posta, ad, profil resmi URL&#39;si</td>
+<td>ABD</td>
+</tr>
+<tr>
+<td>Resend Inc.</td>
+<td>İşlemsel e-posta (şifre sıfırlama vb.)</td>
+<td>E-posta adresi</td>
+<td>ABD</td>
+</tr>
+<tr>
+<td>RapidAPI Marketplace (Instagram Looter, FlashAPI)</td>
+<td>Instagram medya URL çıkarımı</td>
+<td>Yalnızca paylaştığınız Instagram gönderi URL&#39;si</td>
+<td>ABD</td>
+</tr>
+<tr>
+<td>Fly.io (yt-dlp mikroservisi)</td>
+<td>TikTok/YouTube video indirme</td>
+<td>Yalnızca video URL&#39;si</td>
+<td>ABD / AB</td>
+</tr>
+</tbody></table>
+<p>Bu aktarımlar, kullanıcının uygulamayı kullanırken paylaştığı içeriklerle sınırlıdır ve hizmetin işleyişi için zorunludur. Kayıt sırasında ve uygulama içi onay ekranlarında bu aktarımlara ilişkin <strong>açık rızanız</strong> alınır.</p>
+<hr>
+<h2>8. Kişisel Verilerin Saklama Süresi</h2>
+<table>
+<thead>
+<tr>
+<th>Veri Kategorisi</th>
+<th>Saklama Süresi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aktif hesap verileri</td>
+<td>Hesabınız aktif olduğu sürece</td>
+</tr>
+<tr>
+<td>Hesap silme sonrası</td>
+<td>Silme talebinden itibaren 30 gün içinde tüm tanımlanabilir veriler silinir; istisnai olarak yasal yükümlülük gereği vergi/fatura kayıtları 10 yıl saklanır (VUK Md. 253)</td>
+</tr>
+<tr>
+<td>Topluluk gönderileri</td>
+<td>Hesap silmeden gönderiler manuel olarak silinmediği takdirde gönderiler kalır; hesap silindiğinde anonimleştirilir</td>
+</tr>
+<tr>
+<td>Sunucu erişim/güvenlik logları</td>
+<td>90 gün</td>
+</tr>
+<tr>
+<td>Push bildirim tokeni</td>
+<td>Tokeni geçersiz kılan iOS olayına kadar veya 6 ay süreyle kullanılmayan tokenler</td>
+</tr>
+<tr>
+<td>Yedeklemeler</td>
+<td>30 günlük döner yedek; hesap silindikten sonra en geç 30 gün içinde tüm yedeklerden silinir</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Veri Sahibi Olarak Haklarınız (KVKK Md. 11)</h2>
+<p>KVKK Md. 11 uyarınca aşağıdaki haklara sahipsiniz:</p>
+<ol>
+<li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
+<li>İşlenmişse bilgi talep etme,</li>
+<li>İşlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+<li>Yurt içinde / yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+<li>Eksik / yanlış işlenmişse düzeltilmesini isteme,</li>
+<li>KVKK Md. 7&#39;de öngörülen şartlar çerçevesinde silinmesini / yok edilmesini isteme,</li>
+<li>Aktarım yapılan üçüncü kişilere yukarıdaki düzeltme/silme işlemlerinin bildirilmesini isteme,</li>
+<li>İşlenen verilerin münhasıran otomatik sistemlerle analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+<li>Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
+</ol>
+<p>Haklarınızı kullanmak için <strong><a href="mailto:support@macrolight.app">support@macrolight.app</a></strong> adresine başvurunuz. Kimliğinizi doğrulamak adına talebinizin hesabınıza bağlı e-posta adresinden gönderilmesini rica ederiz. Talepleriniz en geç <strong>30 gün</strong> içinde sonuçlandırılır (Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ Md. 6).</p>
+<p>Talebimizin reddi, verdiğimiz cevabın yetersiz bulunması veya süresinde yanıtlanmaması halinde <strong>Kişisel Verileri Koruma Kurulu</strong>&#39;na (<a href="https://www.kvkk.gov.tr">www.kvkk.gov.tr</a>) şikâyette bulunabilirsiniz.</p>
+<hr>
+<h2>10. AB/AEA Kullanıcıları için GDPR Hakları</h2>
+<p>AB/AEA&#39;da yerleşik kullanıcılar için Genel Veri Koruma Tüzüğü (GDPR) hükümleri uygulanır.</p>
+<h3>Hukuki Dayanaklar (GDPR Md. 6)</h3>
+<table>
+<thead>
+<tr>
+<th>Veri / İşleme</th>
+<th>Hukuki Dayanak</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hesap yönetimi, abonelik</td>
+<td>Md. 6(1)(b) – Sözleşmenin ifası</td>
+</tr>
+<tr>
+<td>Sağlık verileri (kilo, boy, kalori)</td>
+<td>Md. 9(2)(a) – Açık rıza (&quot;explicit consent&quot;)</td>
+</tr>
+<tr>
+<td>Güvenlik logları, dolandırıcılık önleme</td>
+<td>Md. 6(1)(f) – Meşru menfaat</td>
+</tr>
+<tr>
+<td>Pazarlama e-postaları</td>
+<td>Md. 6(1)(a) – Rıza</td>
+</tr>
+<tr>
+<td>Yasal yükümlülükler</td>
+<td>Md. 6(1)(c) – Hukuki yükümlülük</td>
+</tr>
+</tbody></table>
+<h3>Veri Sahibi Hakları (GDPR Md. 15-22)</h3>
+<ul>
+<li>Erişim hakkı (Md. 15)</li>
+<li>Düzeltme hakkı (Md. 16)</li>
+<li>Silme hakkı / &quot;unutulma hakkı&quot; (Md. 17)</li>
+<li>İşlemenin kısıtlanması (Md. 18)</li>
+<li>Veri taşınabilirliği (Md. 20)</li>
+<li>İtiraz hakkı (Md. 21)</li>
+<li>Otomatik karar verme ve profillendirmeye karşı haklar (Md. 22)</li>
+</ul>
+<p>Bu hakları kullanmak için <strong><a href="mailto:support@macrolight.app">support@macrolight.app</a></strong> adresine başvurunuz. AB üyesi ülkenizdeki <strong>gözetim makamına</strong> (DPA) şikâyette bulunma hakkınız da mevcuttur.</p>
+<h3>Veri Koruma Görevlisi (DPO)</h3>
+<p>Mevcut işletme büyüklüğümüz GDPR Md. 37 kapsamında zorunlu DPO ataması gerektirmemekle birlikte, gizlilikle ilgili tüm sorularınız için tek nokta iletişim: <strong><a href="mailto:support@macrolight.app">support@macrolight.app</a></strong></p>
+<hr>
+<h2>11. Çocukların Kişisel Verileri</h2>
+<p>Macrolight, <strong>13 yaşın altındaki çocuklara yönelik bir hizmet değildir</strong> ve bilerek 13 yaş altındaki kullanıcıların verilerini toplamayız. Apple App Store kuralları gereği uygulamamız 4+ yaş derecelendirmesinde olmasına rağmen hesap açılışı 13 yaş ve üzeri için kabul edilir. AB/AEA&#39;da bu sınır GDPR Md. 8 uyarınca üye devletin belirlediği yaşa (genelde 16) çıkarılabilir.</p>
+<p>13 yaşın altında bir çocuğun verisini topladığımızı fark edersek, hesap derhal silinir. Velilerin / yasal temsilcilerin <strong><a href="mailto:support@macrolight.app">support@macrolight.app</a></strong> adresine başvurması halinde tüm veriler silinir.</p>
+<hr>
+<h2>12. Veri Güvenliği</h2>
+<p>Verilerinizi korumak için aşağıdaki teknik ve idari tedbirleri uygularız:</p>
+<ul>
+<li>TLS 1.2+ ile uçtan uca şifreli iletim</li>
+<li>Supabase Row-Level Security (RLS) politikaları ile veri erişim kontrolü</li>
+<li>Şifrelerin bcrypt ile hash&#39;lenmesi (açık metin saklanmaz)</li>
+<li>API anahtarlarının ortam değişkenlerinde tutulması, kaynak kodunda yer almaması</li>
+<li>Düzenli yedekleme ve felaket kurtarma planları</li>
+<li>Sınırlı sayıda personelin yalnızca destek görevleri kapsamında veriye erişimi</li>
+<li>Şüpheli giriş aktivitesinin izlenmesi</li>
+</ul>
+<p>Hiçbir sistem %100 güvenli olmamakla birlikte, sektör standartlarındaki en iyi uygulamaları takip etmekteyiz.</p>
+<hr>
+<h2>13. Veri İhlali Bildirimi</h2>
+<p>Yetkisiz erişim, sızıntı veya kayıp gibi bir kişisel veri ihlali tespit edilmesi halinde:</p>
+<ul>
+<li><strong>KVKK kapsamında:</strong> Kurul&#39;a 72 saat içinde bildirim yapılır ve etkilenen veri sahipleri makul sürede bilgilendirilir (Veri İhlali Bildirim Tebliği).</li>
+<li><strong>GDPR kapsamında:</strong> İlgili gözetim makamına 72 saat içinde bildirim, yüksek riskli durumlarda veri sahiplerine doğrudan bildirim yapılır (Md. 33-34).</li>
+</ul>
+<hr>
+<h2>14. Apple Privacy Nutrition Labels Eşleştirmesi</h2>
+<p>App Store gizlilik etiketleri (Privacy Nutrition Labels) için verilerin eşleştirilmesi:</p>
+<table>
+<thead>
+<tr>
+<th>App Store Kategorisi</th>
+<th>Toplanan Veri</th>
+<th>Bağlantı</th>
+<th>Takip</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Sizinle Bağlantılı Veri</strong></td>
+<td>E-posta, ad, kullanıcı içeriği, sağlık ve fitness verileri (kilo, boy), satın alma geçmişi, tanımlayıcılar (kullanıcı kimliği), kullanım verileri, tanılama</td>
+<td>Evet, kullanıcı kimliğine bağlı</td>
+<td>Hayır</td>
+</tr>
+<tr>
+<td><strong>Sizinle Bağlantılı Olmayan Veri</strong></td>
+<td>Çökme logları, performans metrikleri</td>
+<td>Hayır</td>
+<td>Hayır</td>
+</tr>
+</tbody></table>
+<p><strong>Üçüncü taraf takip yapılmamaktadır.</strong></p>
+<hr>
+<h2>15. Politika Değişiklikleri</h2>
+<p>Bu Politika zaman zaman güncellenebilir. Önemli değişiklikler durumunda, e-posta ve uygulama içi bildirimle sizi bilgilendiririz. Politikanın güncel sürümüne her zaman bu sayfadan erişebilirsiniz. Yürürlük tarihi belgenin başında yer alır.</p>
+<hr>
+<h2>16. İletişim</h2>
+<p>Bu Politika hakkında sorularınız, talepleriniz veya şikâyetleriniz için:</p>
+<p><strong>E-posta:</strong> <a href="mailto:support@macrolight.app">support@macrolight.app</a>
+<strong>Posta:</strong> Talep üzerine yazılı adres bilgisi paylaşılır.</p>
+<hr>
+<p><strong>Versiyon 1.0 — Yürürlük tarihi: 2026-05-06</strong></p>
+
+  <footer>© Macrolight · <a href="mailto:support@macrolight.app">support@macrolight.app</a></footer>
+</div>
+</body>
+</html>
